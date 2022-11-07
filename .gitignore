@@ -3,3 +3,5 @@
 /Packages
 /*.xcodeproj
 xcuserdata/
+config.bat
+node_modules
